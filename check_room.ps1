@@ -5,6 +5,7 @@
 Import-Module Microsoft.Graph.Authentication
 Import-Module Microsoft.Graph.Users # Get-MgUserCalendarView など
 Import-Module Microsoft.Graph.Users.Actions # Find-MgUserMeetingTime など
+Import-Module Microsoft.Graph.Calendar
 
 function Find-AvailableRoom {
     param (
